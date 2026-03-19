@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Larita Luxury Hotel | Heart of the City</title>
+<meta name="description" content="Larita Luxury Hotel – Located in the heart of the city, offering top-notch amenities for a perfect stay since 1970."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-logo">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L9 8H3l5 4-2 6 6-4 6 4-2-6 5-4h-6L12 2z"/></svg>
+    <span>LARITA</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#hero">HOME</a></li>
+    <li><a href="#rooms">ROOMS &amp; SUITES</a></li>
+    <li><a href="#welcome">EXPLORE LARITA</a></li>
+    <li><a href="#features">NEWS &amp; OFFERS</a></li>
+    <li><a href="#facilities">CONTACT</a></li>
+  </ul>
+  <button class="nav-reserve" onclick="openBookingModal()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+    RESERVATION
+  </button>
+  <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="menu-overlay" id="menuOverlay" onclick="toggleMenu()"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-btn" onclick="toggleMenu()">✕</button>
+  <a href="#hero" onclick="toggleMenu()">HOME</a>
+  <a href="#rooms" onclick="toggleMenu()">ROOMS &amp; SUITES</a>
+  <a href="#welcome" onclick="toggleMenu()">EXPLORE LARITA</a>
+  <a href="#features" onclick="toggleMenu()">NEWS &amp; OFFERS</a>
+  <a href="#facilities" onclick="toggleMenu()">CONTACT</a>
+  <button class="gold-btn" onclick="toggleMenu();openBookingModal()" style="margin-top:1rem;justify-content:center">RESERVATION</button>
+</div>
+
+<section id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-stars">
+      <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+    </div>
+    <h1 class="hero-title">LARITA LUXURY HOTEL</h1>
+    <p class="hero-sub">Located in the heart of the city, this luxurious, modern hotel offers top-notch amenities for a perfect stay.</p>
+    <a href="#welcome" class="hero-btn">EXPLORE &nbsp;→</a>
+  </div>
+  <button class="hero-arrow left" onclick="changeHeroSlide(-1)">‹</button>
+  <button class="hero-arrow right" onclick="changeHeroSlide(1)">›</button>
+  <div class="hero-scroll">
+    <div class="scroll-arrow"></div>
+    <span>SCROLL</span>
+  </div>
+</section>
+
+<div class="hero-bar">
+  <div class="hero-bar-left">
+    <span class="since-badge">SINCE 1970 – 54 YEARS OF OPERATION</span>
+    <button class="story-btn">LARITA STORY →</button>
+  </div>
+  <div class="hero-bar-stats">
+    <div class="stat-item">
+      <div class="stat-num">+6.4K</div>
+      <div class="stat-label">Bookings</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">4.9/5 ★</div>
+      <div class="stat-label">3.5K Reviews</div>
+    </div>
+  </div>
+</div>
+
+<section id="features">
+  <div class="features-grid">
+    <div class="feature-card fade-up stagger-1">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+      </div>
+      <div>
+        <div class="feature-title">Located in the heart of the city</div>
+        <div class="feature-text">Ideally located in the city's heart for easy access and convenience.</div>
+      </div>
+    </div>
+    <div class="feature-card fade-up stagger-2">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19V9a2 2 0 012-2h12a2 2 0 012 2v10M2 19h20M6 12h4M6 15h4M14 12h4M14 15h4M8 7V5a4 4 0 018 0v2"/></svg>
+      </div>
+      <div>
+        <div class="feature-title">Luxurious, modern, and comfortable</div>
+        <div class="feature-text">Experience a luxurious, modern, and fully equipped space for comfort.</div>
+      </div>
+    </div>
+    <div class="feature-card fade-up stagger-3">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 014-4h4a4 4 0 014 4v2"/><path d="M16 3.13a4 4 0 010 7.75"/><path d="M21 21v-2a4 4 0 00-3-3.85"/></svg>
+      </div>
+      <div>
+        <div class="feature-title">Friendly and welcoming staff</div>
+        <div class="feature-text">Our friendly and welcoming staff ensure a delightful stay every time.</div>
+      </div>
+    </div>
+    <div class="feature-card fade-up stagger-4">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><circle cx="7" cy="7" r="1.5" fill="currentColor"/></svg>
+      </div>
+      <div>
+        <div class="feature-title">Best prices and great offers</div>
+        <div class="feature-text">Enjoy unbeatable prices with fantastic offers tailored just for you.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="welcome">
+  <div class="welcome-inner">
+    <div class="welcome-images fade-up">
+      <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80" alt="Luxury Room"/>
+      <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=600&q=80" alt="Hotel Suite"/>
+    </div>
+    <div class="fade-up stagger-2">
+      <div class="welcome-tag">WELCOME TO LARITA</div>
+      <h2 class="welcome-title">Luxury hotel in the heart of the city.</h2>
+      <p class="welcome-text">Larita Luxury Hotel, in the heart of the city, offers over 500 modern, luxurious rooms. Enjoy premium facilities, perfect for relaxation and indulgence. Our friendly staff ensures a seamless, personalised experience, with stunning city views. Discover true luxury and hospitality at Larita.</p>
+      <button class="gold-btn" onclick="document.getElementById('rooms').scrollIntoView({behavior:'smooth'})">READ MORE &nbsp;→</button>
+    </div>
+  </div>
+  <div class="reviews-row">
+    <div class="review-badge fade-up stagger-1">
+      <div class="review-logo">B.</div>
+      <div class="review-info">
+        <div class="review-score">4.9/5 <span>★★★★★</span></div>
+        <div class="review-quality">Excellent</div>
+        <div class="review-count">3.5K Reviews on Booking</div>
+      </div>
+    </div>
+    <div class="review-badge fade-up stagger-2">
+      <div class="review-logo agoda">agoda</div>
+      <div class="review-info">
+        <div class="review-score">5/5 <span>★★★★★</span></div>
+        <div class="review-quality">Excellent</div>
+        <div class="review-count">4.1K Reviews on Agoda</div>
+      </div>
+    </div>
+    <div class="review-badge fade-up stagger-3">
+      <div class="review-logo trip" style="font-size:0.85rem;font-weight:700;color:#34e0a1">TripAdvisor</div>
+      <div class="review-info">
+        <div class="review-score">4.8/5 <span>★★★★★</span></div>
+        <div class="review-quality" style="color:#34e0a1">Good</div>
+        <div class="review-count">2.4K Reviews on Tripadvisor</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rooms">
+  <span class="section-eyebrow">EXQUISITE AND LUXURIOUS</span>
+  <h2 class="section-title">Room and suite collection</h2>
+  <div class="rooms-slider">
+    <div id="roomCards">
+    </div>
+    <div class="slider-nav prev"><button onclick="changeRoom(-1)">‹</button></div>
+    <div class="slider-nav next"><button onclick="changeRoom(1)">›</button></div>
+    <div class="slider-dots" id="sliderDots"></div>
+  </div>
+</section>
+
+<section id="facilities">
+  <span class="section-eyebrow">MODERN AND COMFORTABLE</span>
+  <h2 class="section-title" style="color:#1a1511">Facilities and amenities</h2>
+  <div class="facilities-grid">
+    <div class="facility-card fade-up stagger-1">
+      <div class="facility-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12.55a11 11 0 0114.08 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01"/></svg>
+      </div>
+      <div>
+        <div class="facility-name">High Speed Wifi</div>
+        <div class="facility-desc">Enjoy seamless, high-speed internet access throughout the hotel.</div>
+      </div>
+    </div>
+    <div class="facility-card fade-up stagger-2">
+      <div class="facility-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4a2 2 0 012 2v3a2 2 0 01-2 2h-4M1 16v2a2 2 0 002 2h2M5 3V1M19 10v2M7 21h4"/></svg>
+      </div>
+      <div>
+        <div class="facility-name">Parking Space</div>
+        <div class="facility-desc">Ample and secure parking space provided for all hotel guests.</div>
+      </div>
+    </div>
+    <div class="facility-card fade-up stagger-3">
+      <div class="facility-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11l18-5v12l-18-5v-2zM11.6 11l-2-5.5M11.6 11l-2 5.5"/></svg>
+      </div>
+      <div>
+        <div class="facility-name">Restaurant &amp; Bar</div>
+        <div class="facility-desc">Savour gourmet dishes and cocktails at our elegant restaurant and bar.</div>
+      </div>
+    </div>
+    <div class="facility-card fade-up stagger-1">
+      <div class="facility-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+      </div>
+      <div>
+        <div class="facility-name">Spa Center</div>
+        <div class="facility-desc">Indulge in a variety of relaxing and rejuvenating treatments at our spa.</div>
+      </div>
+    </div>
+    <div class="facility-card fade-up stagger-2">
+      <div class="facility-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="18" cy="15" r="3"/><circle cx="9" cy="12" r="1"/><path d="M9 12V5l9-3v7"/></svg>
+      </div>
+      <div>
+        <div class="facility-name">Fitness Center</div>
+        <div class="facility-desc">Stay active with state-of-the-art fitness equipment in our modern gym.</div>
+      </div>
+    </div>
+    <div class="facility-card fade-up stagger-3">
+      <div class="facility-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h20M2 17c3.33-3 6.67-3 10-0s6.67 3 10 0M2 7c3.33 3 6.67 3 10 0s6.67-3 10 0"/></svg>
+      </div>
+      <div>
+        <div class="facility-name">Swimming Pool</div>
+        <div class="facility-desc">Refresh and unwind in our pristine outdoor swimming pool.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="video-section">
+  <div class="video-bg"></div>
+  <div class="video-overlay"></div>
+  <div class="video-content">
+    <span class="video-eyebrow">HOTEL VIDEO</span>
+    <h2 class="video-title">Explore Larita Luxury Hotel</h2>
+    <button class="play-btn" onclick="openVideoModal()">
+      <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+    </button>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">LARITA LUXURY HOTEL</div>
+  <div class="footer-links">
+    <a href="#hero">Home</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#welcome">About</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#features">Contact</a>
+  </div>
+  <p>© 2024 Larita Luxury Hotel. All rights reserved. Since 1970.</p>
+</footer>
+
+<div class="modal-overlay" id="bookingModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('bookingModal')">✕</button>
+    <div id="bookingForm">
+      <div class="modal-title">Make a Reservation</div>
+      <div class="modal-sub">LARITA LUXURY HOTEL — Complete your booking below</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>CHECK-IN</label>
+          <input type="date" id="checkin" min="">
+        </div>
+        <div class="form-group">
+          <label>CHECK-OUT</label>
+          <input type="date" id="checkout" min="">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>ROOM TYPE</label>
+          <select id="roomSelect">
+            <option>Standard Room — $210/night</option>
+            <option>Deluxe Room — $320/night</option>
+            <option>Junior Suite — $480/night</option>
+            <option>Presidential Suite — $950/night</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>GUESTS</label>
+          <select>
+            <option>1 Adult</option>
+            <option>2 Adults</option>
+            <option>2 Adults, 1 Child</option>
+            <option>2 Adults, 2 Children</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>FULL NAME</label>
+        <input type="text" placeholder="Your full name">
+      </div>
+      <div class="form-group">
+        <label>EMAIL ADDRESS</label>
+        <input type="email" placeholder="your@email.com">
+      </div>
+      <div class="form-group">
+        <label>PROMO CODE (optional)</label>
+        <input type="text" placeholder="Enter promo code">
+      </div>
+      <button class="form-submit" onclick="confirmBooking()">CONFIRM BOOKING</button>
+    </div>
+    <div class="booking-success" id="bookingSuccess">
+      <div class="success-icon">✓</div>
+      <div class="success-title">Booking Confirmed!</div>
+      <div class="success-text">Thank you for choosing Larita Luxury Hotel.<br>A confirmation has been sent to your email.</div>
+      <div class="conf-num">Confirmation #LRH-<span id="confNum"></span></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="videoModal">
+  <div class="modal video-modal">
+    <button class="modal-close" style="color:#fff;top:0.7rem;right:0.7rem;font-size:1.6rem" onclick="closeModal('videoModal')">✕</button>
+    <iframe src="https://www.youtube.com/embed/KoB1ZHhxVhE?autoplay=1" allow="autoplay;encrypted-media" allowfullscreen frameborder="0"></iframe>
+  </div>
+</div>
+
+<div class="modal-overlay" id="roomModal">
+  <div class="modal room-modal">
+    <button class="modal-close" onclick="closeModal('roomModal')">✕</button>
+    <div id="roomModalContent"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
